@@ -1,0 +1,21 @@
+SITE NEURO FORMA - VERSION SANS MENTION QUALIOPI / NDA
+=======================================================
+
+1) Dezippez l'archive.
+2) Test local : ouvrez index.html (les pages internes fonctionnent apres mise en ligne).
+3) Mise en ligne : envoyez TOUT le contenu de ce dossier (index.html, assets/, .htaccess, robots.txt)
+   a la racine de votre hebergement (souvent /www ou /public_html) via FTP.
+4) .htaccess (Apache/LWS/OVH) et web.config (IIS) sont inclus : ils permettent aux
+   URL /programme, /formateurs, /contact, /mentions-legales de fonctionner.
+
+MODIFICATIONS DE CETTE VERSION
+------------------------------
+- Toute mention "Qualiopi", "certifie", "OPCO", "FNE", "CPF", "prise en charge",
+  "financement" a ete supprimee du site.
+- Le numero de declaration d'activite (NDA) a ete retire des mentions legales.
+- Les indicateurs remplaces par des KPI d'adoption de l'IA :
+  * 78 % des entreprises utilisent deja l'IA dans au moins une fonction
+  * 44 % des competences transformees d'ici 2030
+  * 2026 : obligations AI Act pleinement applicables
+  * x3 de productivite sur les taches assistees par IA
+- "Attestation nominative Qualiopi" -> "Attestation de formation nominative".
